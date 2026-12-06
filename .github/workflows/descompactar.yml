@@ -1,10 +1,13 @@
 name: Descompactar site
 
+
 on:
   workflow_dispatch:
 
+
 permissions:
   contents: write
+
 
 jobs:
   unzip:
@@ -16,7 +19,7 @@ jobs:
           set -e
           rm -rf /tmp/extracted
           mkdir -p /tmp/extracted
-          unzip -o jla-negocios-loja-105-produtos-LEVE-2026-12-05.zip -d /tmp/extracted
+          unzip -o jla-negocios-loja-114-produtos-LEVE-2026-12-06.zip -d /tmp/extracted
           INDEX_PATH=$(find /tmp/extracted -name index.html | head -n 1)
           echo "index.html em: $INDEX_PATH"
           SITE_DIR=$(dirname "$INDEX_PATH")
