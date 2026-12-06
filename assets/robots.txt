@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muse.ai/s/ishop-dropshipping-produtos-em-alta-jc71xxnxbxxxv4xn/Z4-0oo4RJr5g7PEgfG583if3IMXa6xgAwn3JZw_UeoU/assets/sitemap.xml
